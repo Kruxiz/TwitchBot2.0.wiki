@@ -25,6 +25,7 @@ There's a "Client Secret" value that is hidden by default and it should be treat
 ![](https://private-user-images.githubusercontent.com/2943071/322492702-53c89b80-3724-481d-9d08-9eed8bb43393.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDY3MzU4MjAsIm5iZiI6MTc0NjczNTUyMCwicGF0aCI6Ii8yOTQzMDcxLzMyMjQ5MjcwMi01M2M4OWI4MC0zNzI0LTQ4MWQtOWQwOC05ZWVkOGJiNDMzOTMucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MDUwOCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTA1MDhUMjAxODQwWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9M2FlNjEyYWUyMmVlNThkMzMyNmJkNzI1NGE3Nzk3N2IxNWIxZTM5NjViMDQ5NDc4NmUxZmZiZDdkNzdmM2RlZCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.k9q_IUSBaH8tYiJ22-AlVKlMXX_DZIjkpboUXBTA5aI)
 * Press "WIN" button on your keyboard, or click the "Start" menu manually
 * Start typing "env", and the first thing that comes up in the search will be "Edit the system environment variables". Press Enter to open that
+
 ![](https://github.com/KumoKairo/Spotify-Twitch-Song-Requests/wiki/images/spotify_004_env.PNG)
 
 * Click "Environment Variables..." button
